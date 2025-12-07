@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizan University - Custom CSS Mobile First</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="univ.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">
+                <i class="fas fa-graduation-cap"></i> Mizan University
+            </a>
+            <button class="navbar-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="navbar-menu" id="navMenu">
+                <a href="#programs" class="navbar-link">Programs</a>
+                <a href="#stats" class="navbar-link">About</a>
+                <a href="#contact" class="navbar-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Welcome to Mizan University</h1>
+            <p class="hero-text">Empowering minds, shaping futures through excellence in education</p>
+            <a href="#programs" class="btn btn-primary">Explore Programs</a>
+        </div>
+    </section>
+
+    <!-- PROGRAMS SECTION -->
+    <section class="programs py-5" id="programs">
+        <div class="container">
+            <h2 class="section-title text-center">Our Programs</h2>
+            <p class="section-subtitle text-center">Choose from our diverse range of academic programs</p>
+            
+            <div class="row">
+                <div class="col col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop" alt="Computer Science" class="card-img">
+                        <div class="card-body">
+                            <h3 class="card-title">Computer Science</h3>
+                            <p class="card-text">Master programming, AI, and software development with industry experts.</p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop" alt="Business" class="card-img">
+                        <div class="card-body">
+                            <h3 class="card-title">Business Administration</h3>
+                            <p class="card-text">Develop leadership skills and business acumen for tomorrow's challenges.</p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=300&fit=crop" alt="Medicine" class="card-img">
+                        <div class="card-body">
+                            <h3 class="card-title">Medical Sciences</h3>
+                            <p class="card-text">Train to become healthcare professionals who make a difference.</p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats py-5" id="stats">
+        <div class="container">
+            <h2 class="section-title text-center">Our Achievements</h2>
+            <div class="row">
+                <div class="col col-md-6 col-lg-3">
+                    <div class="stat-card">
+                        <div class="stat-number">15,000+</div>
+                        <div class="stat-label">Students</div>
+                    </div>
+                </div>
+                <div class="col col-md-6 col-lg-3">
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Faculty Members</div>
+                    </div>
+                </div>
+                <div class="col col-md-6 col-lg-3">
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Programs</div>
+                    </div>
+                </div>
+                <div class="col col-md-6 col-lg-3">
+                    <div class="stat-card">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Employment Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col col-md-4">
+                    <h3 class="footer-title">Mizan University</h3>
+                    <p style="color: #ccc;">Empowering minds since 2025. Join us in shaping the future.</p>
+                </div>
+                <div class="col col-md-4">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <a href="#" class="footer-link">Admissions</a>
+                    <a href="#" class="footer-link">Campus Life</a>
+                    <a href="#" class="footer-link">Research</a>
+                    <a href="#" class="footer-link">Alumni</a>
+                </div>
+                <div class="col col-md-4">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <p style="color: #ccc;">
+                        <i class="fas fa-map-marker-alt"></i> 123 University Ave<br>
+                        <i class="fas fa-phone"></i> +251 987 14-3030<br>
+                        <i class="fas fa-envelope"></i> info@mizanuni.edu
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mizan University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

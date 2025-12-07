@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: rgb(247, 237, 237);
+    padding: 20PX 90PX;
+  
+}
+
+.navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-menu{
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+}
+
+.navbar-brand{
+    font-size: 25px;
+    font-weight: bold;
+    color: blue;
+    text-decoration: none;
+}
+
+.navbar-toggle{
+    display: none;
+    font-size: 20px;
+}
+
+.navbar-link{
+    text-decoration: none;
+    color: black;
+}
